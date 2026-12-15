@@ -1,12 +1,18 @@
 ---
 layout: page
-title: 404
+title: Page not found / Page introuvable
 permalink: /404
+sitemap: false
 ---
-
-<p><strong>Page not found :(</strong></p>
-<p>Don't worry - this time it wasn't climate change that melted away this page. Probably it simply vanished among our code base. 
-    Feel free to reach out to us if you cannot find a content that you would have expected here! Thank you for your help.
+{% comment %} GitHub Pages shows this page for every unknown address, so it contains both languages. {% endcomment %}
+<p>
+  This page doesn’t exist or has moved.
+  Go to the <a href="{{ '/en/' | relative_url }}">homepage</a>,
+  or <a href="{{ '/en/contact/' | relative_url }}">contact us</a> if you think something is missing.
 </p>
 
-<img align = "left" width = "800" style = "vertical-align:middle;margin:0px 0px" src = "../../assets/images/lost_in_space.png" alt = "Human in space suite lost in a beautiful strange snow landscape.">
+<p lang="fr">
+  Cette page n’existe pas ou a été déplacée.
+  Retournez à l’<a href="{{ '/fr/' | relative_url }}">accueil</a>
+  ou <a href="{{ '/fr/contact/' | relative_url }}">contactez-nous</a> si vous pensez qu’il manque quelque chose.
+</p>
