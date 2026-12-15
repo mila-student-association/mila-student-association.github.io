@@ -1,0 +1,12 @@
+---
+layout: page
+title: Contact
+permalink: /contact
+---
+
+{% assign contact_page = site.texts | where: "slug", "contact" | first %}
+<div class="content">
+  <div class="content is-full">
+    {{ contact_page.content | markdownify }}
+  </div>
+</div>

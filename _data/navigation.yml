@@ -2,7 +2,9 @@
   link: /about.html
 - name: Team
   link: /team.html
+- name: Events
+  link: /events.html
 - name: Resources
   link: /resources.html
-- name: Join
-  link: /join.html
+- name: Contact
+  link: /contact.html
