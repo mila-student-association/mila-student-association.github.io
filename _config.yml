@@ -16,7 +16,9 @@
 title: AÉM
 tagline: Association Étudiante de Mila / Mila Student Association
 email: association-etudiante-de-mila@tutamail.com
-description: The Mila Student Association
+# Shown by search engines and in link previews. The French version is under "Defaults" below.
+description: The Mila Student Association (AÉM) represents Mila-affiliated students, interns, and postdocs.
+locale: en_CA
 author: The Mila Student Association 
 url: https://aem-mila.org
 logo: /assets/images/favicon.png
@@ -62,6 +64,12 @@ defaults:
       type: "news"
     values:
       layout: "page"
+  # French pages
+  - scope:
+      path: "_pages/fr"
+    values:
+      description: L’Association étudiante de Mila (AÉM) représente les étudiant·es, stagiaires et postdoctorant·es affilié·es à Mila.
+      locale: fr_CA
 
 
 # Build settings
