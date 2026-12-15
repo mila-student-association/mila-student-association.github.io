@@ -1,9 +1,10 @@
+{% assign lang = page.lang | default: site.default_lang %}
 <article class="media">
     <div class="media-content">
-    <h1 class="title is-size-5">{{ item.title }}</h1>
-            {{ item.content }}
+    <h1 class="title is-size-5">{{ item.title[lang] }}</h1>
+            {{ item.content[lang] }}
             <br>
             <br>
-            <a class="tag" href="{{ item.link }}">Download / Link</a>
+            <a class="tag" href="{{ item.link[lang] | default: item.link }}">{{ site.data.ui[lang].download_link }}</a>
     </div>
 </article>

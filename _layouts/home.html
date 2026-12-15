@@ -1,10 +1,11 @@
 ---
 layout: main
 ---
+{% assign lang = page.lang | default: site.default_lang %}
 <div class="columns is-vcentered is-multiline">
   <div class="column is-one-half content">
     <figure class="image">
-      <img src="{{ '/assets/images/icon.png' | relative_url }}">
+      <img src="{{ '/assets/images/icon.png' | relative_url }}" alt="{{ site.data.ui[lang].logo_alt }}">
     </figure>
   </div>
   <div class="column is-one-half content">

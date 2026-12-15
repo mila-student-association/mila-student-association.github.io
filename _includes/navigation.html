@@ -7,7 +7,7 @@
       <a class="navbar-item" href="{{ home.url | default: '/' | relative_url }}">
         <strong>{{ site.title }}</strong>
       </a>
-	    <div role="button" class="navbar-burger burger" aria-label="menu" aria-expanded="false" data-target="navbar-main">
+	    <div role="button" class="navbar-burger burger" aria-label="{{ site.data.ui[lang].menu }}" aria-expanded="false" data-target="navbar-main">
   		  <span aria-hidden="true"></span>
     		<span aria-hidden="true"></span>
     		<span aria-hidden="true"></span>
@@ -30,7 +30,7 @@
       <div class="navbar-end">
     		<div class="navbar-item">
     		  {% for item in site.data.social %}
-    			<a class="button navbar-social-button" href="{{ item.link }}">
+    			<a class="button navbar-social-button" href="{{ item.link }}" aria-label="{{ item.name[lang] | default: item.name }}">
     			  <i class="{{ item.icon.type }} {{ item.icon.name }} {{ item.icon.source }}-{{ include.icon-size }}" aria-hidden="true">
                   </i>
     			</a>

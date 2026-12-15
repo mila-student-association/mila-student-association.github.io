@@ -1,0 +1,11 @@
+# Land acknowledgement shown in the footer of every page.
+land_acknowledgement:
+  text:
+    en: AÉM is based in Tiohtià:ke/Mooniyang (Montréal), on unceded Indigenous lands. We recognize the Kanien’kehá:ka Nation as the custodians of these lands and waters, and express our gratitude to them.
+    fr: L’AÉM est établie à Tiohtià:ke/Mooniyang (Montréal), en territoire autochtone non cédé. Nous reconnaissons la nation Kanien’kehá:ka comme gardienne de ces terres et de ces eaux, et lui exprimons notre gratitude.
+  link_text:
+    en: (About territorial acknowledgements.)
+    fr: (À propos de la reconnaissance territoriale.)
+  link:
+    en: https://www.concordia.ca/indigenous/resources/territorial-acknowledgement.html
+    fr: https://www.concordia.ca/indigenous/resources/reconnaissance-territoriale.html

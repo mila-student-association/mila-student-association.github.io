@@ -1,9 +1,22 @@
-- title: Bylaws
+# Resources page, in display order.
+# `link` can be one address for both languages, or one per language (en/fr).
+- title:
+    en: Bylaws
+    fr: Règlements généraux
   link: https://github.com/awesome-cryosphere/cryosphere-links
-  content: Here you can download our bylaws.
-- title: Code of Conduct
-  link: https://berlincodeofconduct.org
-  content: We are following the Berlin Code of Conduct.
+  content:
+    en: Here you can download our bylaws.
+    fr: Vous pouvez télécharger nos règlements généraux ici.
+
+- title:
+    en: Code of Conduct
+    fr: Code de conduite
+  link:
+    en: https://berlincodeofconduct.org
+    fr: https://berlincodeofconduct.org/fr
+  content:
+    en: We are following the Berlin Code of Conduct.
+    fr: Nous suivons le Code de conduite de Berlin.
 
 # - title: Coordinate Converter by the Polar Geospatial Center (PGC) at the University of Minnesota
 #   link: https://www.pgc.umn.edu/apps/convert/
@@ -15,6 +28,10 @@
 #   category: tool
 #   content: Tutorial on how to work with data in polar regions, including how to plot data on polar projections, and how to deal with the polar hole.
 
-- title: Visual Kit
+- title:
+    en: Visual Kit
+    fr: Trousse visuelle
   link: /visual-kit/
-  content: Visual kit and assets for AÉM.
+  content:
+    en: Visual kit and assets for AÉM.
+    fr: Trousse visuelle et éléments graphiques de l’AÉM.

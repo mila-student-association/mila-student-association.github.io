@@ -1,4 +1,4 @@
-
+{% assign lang = page.lang | default: site.default_lang %}
 <div class="columns container">
     <div class="column is-one-fifth-desktop is-full-tablet"></div>
     <div class="column">
@@ -8,25 +8,25 @@
             <div class="media-left">
               <figure class="image is-128x128">
                 {% if person.photo != "none" %}
-                <img src="{{ '/assets/images/team/' | append: person.photo | relative_url }}" alt="{{ person.alttext }}">
+                <img src="{{ '/assets/images/team/' | append: person.photo | relative_url }}" alt="{{ person.alttext[lang] | default: person.alttext }}">
                 {% endif %}
               </figure>
             </div>
             <div class="media-content">
               <p class="title is-4">{{ person.fullname }}</p>
-              <p class="subtitle is-6">{{ person.pronouns }}</p>
-              <p class="subtitle is-5">{{ person.affiliation }}</p>
+              <p class="subtitle is-6">{{ person.pronouns[lang] | default: person.pronouns }}</p>
+              <p class="subtitle is-5">{{ person.affiliation[lang] | default: person.affiliation }}</p>
               <!-- <p class="subtitle is-6">{{ person.committee }}</p> -->
               
             </div>
           </div>
           <div class="content">
-            <p>{{ person.bio }}</p>
+            <p>{{ person.bio[lang] | default: person.bio }}</p>
             {% if person.email != "none" %}
               <a class="tag">{{ person.email }}</a>
             {% endif %}
             {% if person.website != "none" %}
-              <a class="tag" href="{{ person.website }}">Website</a>
+              <a class="tag" href="{{ person.website }}">{{ site.data.ui[lang].website }}</a>
             {% endif %}
             {% if person.linkedin != "none" %}
               <a class="tag" href="{{ person.linkedin }}">LinkedIn</a>

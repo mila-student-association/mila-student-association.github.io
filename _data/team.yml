@@ -1,3 +1,9 @@
+# Team members, one entry per person.
+# pronouns, affiliation, bio and alttext can be one text for both languages, or one per language:
+#   bio:
+#     en: English text
+#     fr: Texte français
+
 # - fullname: Julia Kaltenborn
 #   photo: julia_kaltenborn.jpg
 #   pronouns: "she/her"
