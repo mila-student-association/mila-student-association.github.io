@@ -3,8 +3,8 @@
 // Import a Google Font
 @import url('https://fonts.googleapis.com/css?family=Nunito:400,700');
 
-@import "../julias-bulma/bulma/sass/utilities/initial-variables.sass";
-@import "../julias-bulma/bulma/sass/utilities/functions.sass";
+@import "bulma/sass/utilities/initial-variables.sass";
+@import "bulma/sass/utilities/functions.sass";
 
 // Set your brand colors
 $purple: #8A4D76;
@@ -98,17 +98,17 @@ $content-heading-color: $darkerteal;
 
 
 // Import only what you need from Bulma
-@import "../julias-bulma/bulma/sass/utilities/_all.sass";
-@import "../julias-bulma/bulma/sass/base/_all.sass";
-@import "../julias-bulma/bulma/sass/elements/button.sass";
-@import "../julias-bulma/bulma/sass/elements/tag.sass";
-@import "../julias-bulma/bulma/sass/elements/content.sass";
-@import "../julias-bulma/bulma/sass/elements/container.sass";
-@import "../julias-bulma/bulma/sass/elements/title.sass";
-@import "../julias-bulma/bulma/sass/form/_all.sass";
-@import "../julias-bulma/bulma/sass/components/navbar.sass";
-@import "../julias-bulma/bulma/sass/layout/hero.sass";
-@import "../julias-bulma/bulma/sass/layout/section.sass";
+@import "bulma/sass/utilities/_all.sass";
+@import "bulma/sass/base/_all.sass";
+@import "bulma/sass/elements/button.sass";
+@import "bulma/sass/elements/tag.sass";
+@import "bulma/sass/elements/content.sass";
+@import "bulma/sass/elements/container.sass";
+@import "bulma/sass/elements/title.sass";
+@import "bulma/sass/form/_all.sass";
+@import "bulma/sass/components/navbar.sass";
+@import "bulma/sass/layout/hero.sass";
+@import "bulma/sass/layout/section.sass";
 
 
 .topFixedBar {

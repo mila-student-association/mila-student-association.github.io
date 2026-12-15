@@ -197,7 +197,7 @@ $family-primary: $site-font;
  * from unexpectedly losing their styles after the CDN stylesheet is removed.
  */
 
-@import "../julias-bulma/bulma/bulma.sass";
+@import "bulma/bulma.sass";
 
 /* ==========================================================================
    TYPOGRAPHY II
