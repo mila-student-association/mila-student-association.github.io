@@ -7,8 +7,7 @@
    Visual kit:
    https://aem-mila.org/visual-kit/
 
-   To change between the brand serif and the original sans-serif font,
-   change ONLY the $site-font line in section 4.
+   Fonts are chosen in section 4: $heading-font and $body-font.
    ========================================================================== */
 
 
@@ -16,7 +15,7 @@
    1. GOOGLE FONTS
    ========================================================================== */
 
-@import url("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Nunito:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
 
 
 /* ==========================================================================
@@ -87,13 +86,16 @@ $font-sans: "Nunito",
 
 
 /* ==========================================================================
-   FONT SWITCH
+   FONT CHOICE
 
-   Change ONLY this line to compare the two versions.
+   Change ONLY these two lines to use different fonts.
    ========================================================================== */
 
-$site-font: $font-brand;
-// $site-font: $font-sans;
+/* Headings and navbar */
+$heading-font: $font-brand;
+
+/* All other text */
+$body-font: $font-sans;
 
 
 /* ==========================================================================
@@ -107,8 +109,8 @@ $site-font: $font-brand;
 
 /* --- Typography --------------------------------------------------------- */
 
-$family-sans-serif: $site-font;
-$family-primary:    $site-font;
+$family-sans-serif: $body-font;
+$family-primary:    $body-font;
 
 
 /* --- Core colours ------------------------------------------------------- */
@@ -229,7 +231,7 @@ body {
    ========================================================================== */
 
 /*
- * Regular headings use the selected website font.
+ * Regular headings use $heading-font.
  * Bauhaus is deliberately NOT applied globally.
  */
 
@@ -247,7 +249,7 @@ h6,
 .content h4,
 .content h5,
 .content h6 {
-  font-family: $family-primary;
+  font-family: $heading-font;
   color: $aem-teal;
 }
 
@@ -332,7 +334,7 @@ a {
    ========================================================================== */
 
 .navbar {
-  font-family: $family-primary;
+  font-family: $heading-font;
 
   background-color: $aem-teal;
   border-bottom: none;
@@ -635,7 +637,7 @@ a {
 
 
 .resource-title {
-  font-family: $family-primary;
+  font-family: $heading-font;
   color: $aem-teal;
 
   font-weight: 700;
