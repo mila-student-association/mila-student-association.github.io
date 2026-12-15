@@ -5,7 +5,9 @@ translation_key: team
 ## We have a great team!
 Our team members:
 
-{% assign people = site.data.team | sample: site.data.team.size %}
+{% assign people = site.data.team %}
+{% comment %} Shuffle the team. `sample: 1` returns a single person instead of a list, so skip it then. {% endcomment %}
+{% if people.size > 1 %}{% assign people = people | sample: people.size %}{% endif %}
 {% for person in people %}
   {% assign side = forloop.index0 | modulo: 2 %}
     {% if side == 1 %}
