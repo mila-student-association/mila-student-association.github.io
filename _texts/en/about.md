@@ -1,4 +1,6 @@
 ---
+lang: en
+translation_key: about
 ---
 Information about us ...
 

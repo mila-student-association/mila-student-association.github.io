@@ -1,4 +1,6 @@
 ---
+lang: en
+translation_key: team
 ---
 ## We have a great team!
 Our team members:

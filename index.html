@@ -1,18 +1,5 @@
 ---
-layout: main
-title: Home
+layout: null
+redirect_to: /en/
+sitemap: false
 ---
-<div class = "columns is-vcentered is-multiline">
-      <div class = "column is-one-half content">
-        <figure class = "image">
-          <img src = "/assets/images/icon.png">
-        </figure>
-      </div>
-      <div class = "column is-one-half content">
-        {% assign index_page = site.texts | where: "slug", "index" | first %}
-        {{ index_page.content | markdownify }}
-        <br>
-      </div>
-</div>
-<!--  -->
-

@@ -1,0 +1,13 @@
+---
+layout: page
+---
+<div class="content">
+  <div class="content is-full">
+    {% include page-text.html %}
+  </div>
+  <div class="content">
+    {% for item in site.data.resources %}
+    {% include resources-item.html %}
+    {% endfor %}
+  </div>
+</div>

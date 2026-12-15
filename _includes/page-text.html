@@ -1,0 +1,9 @@
+{% comment %}
+  Renders the Markdown document in _texts/ that has the same
+  `lang` and `translation_key` as the current page.
+{% endcomment %}
+{% assign text = site.texts
+  | where: "translation_key", page.translation_key
+  | where: "lang", page.lang
+  | first %}
+{{ text.content | markdownify }}

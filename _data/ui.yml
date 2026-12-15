@@ -1,0 +1,17 @@
+# Short interface texts that are reused across pages.
+# Usage in templates:
+#   {% assign lang = page.lang | default: site.default_lang %}
+#   {{ site.data.ui[lang].read_more }}
+en:
+  read_more: Read more
+  download: Download
+  website: Website
+  menu: Menu
+  contact_us: Contact us
+
+fr:
+  read_more: En savoir plus
+  download: Télécharger
+  website: Site web
+  menu: Menu
+  contact_us: Contactez-nous

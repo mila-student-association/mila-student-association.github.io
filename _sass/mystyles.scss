@@ -439,6 +439,22 @@ a {
 }
 
 
+/* --- Language switcher -------------------------------------------------- */
+
+.navbar-end .language-switch {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+
+  /* Separator from the social buttons (desktop navbar only) */
+  @include desktop {
+    margin-left: 0.75rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    border-left: 1px solid $aem-teal-light;
+  }
+}
+
+
 /* ==========================================================================
    11. FIXED TOP BAR
    ========================================================================== */

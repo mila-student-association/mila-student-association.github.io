@@ -1,4 +1,6 @@
 ---
+lang: en
+translation_key: code-of-conduct
 ---
 ## ML4Cryo
 ML4Cryo is a community forum, consisting of a slack space and an email list, for the global community working at the intersection of the cryosphere and machine learning. The community tools (slack space and email list) are used for announcements including high-impact and high-relevance journal postings, call-for-papers, conference notifications, job advertisements, obituaries, broad questions, and other such community-relevant communications. ML4Cryo welcomes a diverse set of members at all scientific career stages including non-scientists, technicians, practitioners, and commercial enterprises.

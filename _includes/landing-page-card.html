@@ -8,7 +8,7 @@
     <div class = "column is-one-third content">
       <figure class = "image">
           <a href="{{ item.link }}">
-              <img src="assets/images/landing-page/{{ item.qr }}" alt="{{ item.link  }}">
+              <img src="{{ '/assets/images/landing-page/' | append: item.qr | relative_url }}" alt="{{ item.link  }}">
           </a>
       </figure>
   </div>
@@ -24,7 +24,7 @@
             <div class="media-left">
               <figure class="image is-128x128">
                 {% if item.qr != "none" %}
-                <img src="assets/images/landing-page/{{ item.qr }}" alt="{{ item.link  }}">
+                <img src="{{ '/assets/images/landing-page/' | append: item.qr | relative_url }}" alt="{{ item.link  }}">
                 {% endif %}
               </figure>
             </div>

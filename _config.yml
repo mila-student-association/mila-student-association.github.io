@@ -21,6 +21,18 @@ author: The Mila Student Association
 url: https://aem-mila.org
 logo: /assets/images/favicon.png
 
+# Languages
+# Custom settings, read by the templates in _layouts/ and _includes/.
+default_lang: en
+
+languages:
+  - en
+  - fr
+
+language_names:
+  en: English
+  fr: Français
+
 # Reading Files
 include:
   - _pages
