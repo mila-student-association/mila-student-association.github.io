@@ -16,12 +16,6 @@ The following packages/software are needed to build the website:
 
 Ideally run the following commands in separate terminal tabs. 
 
-The following is a SASS (Syntactically Awesome Stylesheets) command used for converting a .scss file into a .css file while continuously watching for changes. When the source scss file changes it automatically recompiles the target css file.
-
-```
-sass --watch _sass/mystyles.scss:assets/css/mystyles.css
-```
-
 Build it (needs to be done evertime you change configs, yamls, etc.)
 Builds to path/to/_site
 
@@ -37,6 +31,8 @@ bundle exec jekyll serve --incremental
 
 ## CSS structure
 
-Overwrite css properties here:
+Change styles here (Jekyll compiles them automatically):
 
-assets/css/mystyles.css
+_sass/mystyles.scss
+
+Bulma itself is in _sass/bulma. Do not edit it.
