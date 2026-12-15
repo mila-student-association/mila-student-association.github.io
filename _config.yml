@@ -37,6 +37,15 @@ language_names:
 include:
   - _pages
 
+# Files that should not be published on the website
+# (this list replaces Jekyll's default one, so the Gemfiles etc. must be listed too)
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
 # Collections
 # collections:
 #   content:
