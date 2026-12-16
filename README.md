@@ -100,7 +100,7 @@ Add an entry to `_data/resources.yml`. They are shown in the order of the file.
 
 If both languages use the same address, write it on one line: `link: https://example.org/report`.
 
-To upload a PDF, create the folder `assets/documents/`, put the file there, and link to it with `link: /assets/documents/report.pdf`.
+To upload a PDF, put the file in `assets/documents/` and link to it with `link: /assets/documents/report.pdf`.
 
 ### Add a page
 
@@ -201,9 +201,13 @@ Before you open a pull request, look at your change in both languages and in a n
 - [ ] Homepage: add our partners (student unions, e.g. AÉDIROUM)
 - [ ] Homepage: the English and French texts differ, decide on the last sentence (in or out?)
 - [ ] Team page: divide the team into board and steering committee, and add past boards
-- [ ] Resources page: add bylaws, and check if other documents should be added
+- [ ] Resources page: upload the French version of the bylaws (only the English one is there)
+- [ ] Resources page: check that these bylaws are the most up-to-date ones (there may be another version that was used for the official OBNL registration)
+- [ ] Resources page: check if other documents should be added
 - [ ] Resources page: decide if general assembly notes should be private or public (public notes can go on the website, private ones should probably live somewhere else)
 - [ ] Contact page: add address etc.
+- [ ] Team, Events, Resources and Contact pages: replace the placeholder texts, in English and French (the French versions are still partly in English)
+- [ ] About page: ask a French speaker to check the French text, especially the FAQ
 - [ ] Codeberg: find out how the website is built and published there, then update "How to make a change" above
 
 ## Credits
