@@ -36,3 +36,11 @@ Change styles here (Jekyll compiles them automatically):
 _sass/mystyles.scss
 
 Bulma itself is in _sass/bulma. Do not edit it.
+
+## To do
+
+- [ ] Events page: add a calendar
+- [ ] Homepage: add our partners (student unions, e.g. AÉDIROUM)
+- [ ] Team page: divide the team into board and steering committee, and add past boards
+- [ ] All pages: add a floating "Join AÉM" button
+- [ ] Resources page: add general assembly notes, and decide how to keep them private (everything on this website is public)
