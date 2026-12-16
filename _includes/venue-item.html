@@ -7,9 +7,9 @@
         <div class="media-left">
           <figure class="image is-128x128">
             {% if venue.logo %}
-            <img src="assets/images/venues/{{ venue.logo }}" alt="Logo of {{ venue.fullname }}">
+            <img src="{{ '/assets/images/venues/' | append: venue.logo | relative_url }}" alt="Logo of {{ venue.fullname }}">
             {% else %}
-            <img src="assets/images/venues/venue_placeholder_icon.png" alt="Placeholder Logo">
+            <img src="{{ '/assets/images/venues/venue_placeholder_icon.png' | relative_url }}" alt="Placeholder Logo">
             {% endif %}
           </figure>
         </div>

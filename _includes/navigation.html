@@ -1,10 +1,15 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign lang_pages = site.pages | where: "lang", lang %}
+{% assign home = lang_pages | where: "translation_key", "home" | first %}
 <div class="hero-head">
   <nav class="navbar container is-fixed-top" role=navigation>
     <div class="navbar-brand">
-      <a class="navbar-item" href="/">
+      <a class="navbar-item" href="{{ home.url | default: '/' | relative_url }}">
         <strong>{{ site.title }}</strong>
       </a>
-	    <div role="button" class="navbar-burger burger" aria-label="menu" aria-expanded="false" data-target="navbar-main">
+      {% comment %} On small screens, the language switch is next to the burger instead of inside the menu. {% endcomment %}
+      {% include language-switch.html class="is-hidden-desktop" %}
+	    <div role="button" class="navbar-burger burger" aria-label="{{ site.data.ui[lang].menu }}" aria-expanded="false" data-target="navbar-main">
   		  <span aria-hidden="true"></span>
     		<span aria-hidden="true"></span>
     		<span aria-hidden="true"></span>
@@ -13,27 +18,27 @@
     <div id="navbar-main" class="navbar-menu">
       <div class="navbar-start">
         {% for item in site.data.navigation %}
-
-          {% assign current_url = page.url | remove: '.html' | remove: '/' %}
-          {% assign nav_url = item.link | remove: '.html' | remove: '/' %}
-
+          {% assign destination = lang_pages | where: "translation_key", item.key | first %}
+          {% if destination %}
           <a
-            class="navbar-item{% if current_url == nav_url %} is-active{% endif %}"
-            href="{{ item.link | relative_url }}"
+            class="navbar-item{% if page.translation_key == item.key %} is-active{% endif %}"
+            href="{{ destination.url | relative_url }}"
           >
-            {{ item.name }}
+            {{ item.name[lang] }}
           </a>
+          {% endif %}
         {% endfor %}
       </div>
       <div class="navbar-end">
     		<div class="navbar-item">
     		  {% for item in site.data.social %}
-    			<a class="button navbar-social-button" href="{{ item.link }}">
+    			<a class="button navbar-social-button" href="{{ item.link }}" aria-label="{{ item.name[lang] | default: item.name }}">
     			  <i class="{{ item.icon.type }} {{ item.icon.name }} {{ item.icon.source }}-{{ include.icon-size }}" aria-hidden="true">
                   </i>
     			</a>
     		  {% endfor %}
     		</div>
+        {% include language-switch.html class="is-hidden-touch" %}
       </div>
     </div>
   </nav>

@@ -1,0 +1,11 @@
+{% comment %}
+  SEO metadata: lists every existing language version of the current page.
+{% endcomment %}
+{% if page.translation_key %}
+  {% assign translations = site.pages | where: "translation_key", page.translation_key %}
+  {% for translation in translations %}
+    {% if translation.lang %}
+    <link rel="alternate" hreflang="{{ translation.lang }}" href="{{ translation.url | absolute_url }}">
+    {% endif %}
+  {% endfor %}
+{% endif %}

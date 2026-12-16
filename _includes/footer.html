@@ -1,3 +1,6 @@
+{% assign lang = page.lang | default: site.default_lang %}
+{% assign ui = site.data.ui[lang] %}
+{% assign land = site.data.footer.land_acknowledgement %}
 <div class="hero-foot">
   <footer class="footer">
     <div class="container">
@@ -8,8 +11,8 @@
         <div class="column">
           <div class="content has-text-left is-size-7 land-acknowledgement">
             <p>
-              Based in Tiohtià:ke/Mooniyang (Montréal), on unceded Indigenous lands, with gratitude to their past and present caretakers. 
-              <a href="https://www.concordia.ca/indigenous/resources/territorial-acknowledgement.html">(About territorial acknowledgements.)</a>
+              {{ land.text[lang] }}<br>
+              <a href="{{ land.link[lang] }}">{{ land.link_text[lang] }}</a>
             </p>
           </div>
         </div>
@@ -19,22 +22,22 @@
           <div class="footer-credits is-size-7">
 
             <p class="footer-credit-line">
-              Site created with
+              {{ ui.site_created_with }}
               <a href="https://jekyllrb.com/">Jekyll</a>
-              and
+              {{ ui.and }}
               <a href="https://bulma.io/">Bulma</a>.
             </p>
 
             <p class="footer-credit-line">
-              Ideas borrowed from
+              {{ ui.ideas_borrowed_from }}
               <a href="https://alexhernandezgarcia.github.io/">
                 Alex Hernandez Garcia
               </a>.
             </p>
 
             <p class="footer-credit-line">
-              Creative Commons License
-              <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+              {{ ui.license }}
+              <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/{% if lang != 'en' %}deed.{{ lang }}{% endif %}" aria-label="CC BY-NC-SA 4.0">
                 <i class="fab fa-creative-commons fa-{{ include.icon-size }}" aria-hidden="true"></i>
                 <i class="fab fa-creative-commons-by fa-{{ include.icon-size }}" aria-hidden="true"></i>
                 <i class="fab fa-creative-commons-nc fa-{{ include.icon-size }}" aria-hidden="true"></i>

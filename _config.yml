@@ -16,14 +16,37 @@
 title: AÉM
 tagline: Association Étudiante de Mila / Mila Student Association
 email: association-etudiante-de-mila@tutamail.com
-description: The Mila Student Association ... TODO
+# Shown by search engines and in link previews. The French version is under "Defaults" below.
+description: The Mila Student Association (AÉM) represents Mila-affiliated students, interns, and postdocs.
+locale: en_CA
 author: The Mila Student Association 
-url: https://aem-mila.org
+url: https://aem.quebec
 logo: /assets/images/favicon.png
+
+# Languages
+# Custom settings, read by the templates in _layouts/ and _includes/.
+default_lang: en
+
+languages:
+  - en
+  - fr
+
+language_names:
+  en: English
+  fr: Français
 
 # Reading Files
 include:
   - _pages
+
+# Files that should not be published on the website
+# (this list replaces Jekyll's default one, so the Gemfiles etc. must be listed too)
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
 
 # Collections
 # collections:
@@ -41,6 +64,12 @@ defaults:
       type: "news"
     values:
       layout: "page"
+  # French pages
+  - scope:
+      path: "_pages/fr"
+    values:
+      description: L’Association étudiante de Mila (AÉM) représente les étudiant·es, stagiaires et postdoctorant·es affilié·es à Mila.
+      locale: fr_CA
 
 
 # Build settings

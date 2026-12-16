@@ -1,0 +1,29 @@
+# Short interface texts that are reused across pages.
+# Usage in templates:
+#   {% assign lang = page.lang | default: site.default_lang %}
+#   {{ site.data.ui[lang].read_more }}
+en:
+  read_more: Read more
+  download: Download
+  website: Website
+  menu: Menu
+  contact_us: Contact us
+  download_link: Download / Link
+  logo_alt: AÉM logo
+  site_created_with: Site created with
+  and: and
+  ideas_borrowed_from: Ideas borrowed from
+  license: Creative Commons License
+
+fr:
+  read_more: En savoir plus
+  download: Télécharger
+  website: Site web
+  menu: Menu
+  contact_us: Contactez-nous
+  download_link: Télécharger / Lien
+  logo_alt: Logo de l’AÉM
+  site_created_with: Site créé avec
+  and: et
+  ideas_borrowed_from: Idées empruntées à
+  license: Licence Creative Commons

@@ -1,6 +1,9 @@
 # https://fontawesome.com/
 # https://jpswalsh.github.io/academicons/
-- name: Email
+# `name` is read aloud by screen readers. Use one name, or one per language (en/fr).
+- name:
+    en: Email
+    fr: Courriel
   link: mailto:association-etudiante-de-mila@tutamail.com
   icon:
     source: fa

@@ -1,10 +1,27 @@
-- name: About
-  link: /about.html
-- name: Team
-  link: /team.html
-- name: Events
-  link: /events.html
-- name: Resources
-  link: /resources.html
-- name: Contact
-  link: /contact.html
+# Navbar items, in display order.
+# `key` is the translation_key of the page in _pages/<lang>/. URLs are defined there.
+# An item only appears in a language once its page exists in that language.
+- key: about
+  name:
+    en: About
+    fr: À propos
+
+- key: team
+  name:
+    en: Team
+    fr: Équipe
+
+- key: events
+  name:
+    en: Events
+    fr: Événements
+
+- key: resources
+  name:
+    en: Resources
+    fr: Ressources
+
+- key: contact
+  name:
+    en: Contact
+    fr: Contact
