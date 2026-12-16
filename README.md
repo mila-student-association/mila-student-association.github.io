@@ -20,6 +20,7 @@ The website exists in English and French. Most updates only need a small edit to
 | The list on the Resources page | `_data/resources.yml` |
 | The menu | `_data/navigation.yml` |
 | The email or social media buttons in the menu | `_data/social.yml` |
+| The text and link of the floating "Join AÉM" button | `_data/join.yml` |
 | The land acknowledgement in the footer | `_data/footer.yml` |
 | Small words such as "Website" or "Download / Link" | `_data/ui.yml` |
 | A page's title or address | `_pages/en/` and `_pages/fr/` |
@@ -203,7 +204,7 @@ Before you open a pull request, look at your change in both languages and in a n
 - [ ] Resources page: add bylaws, and check if other documents should be added
 - [ ] Resources page: decide if general assembly notes should be private or public (public notes can go on the website, private ones should probably live somewhere else)
 - [ ] Contact page: add address etc.
-- [ ] All pages: add a floating "Join AÉM" button
+- [ ] Codeberg: find out how the website is built and published there, then update "How to make a change" above
 
 ## Credits
 

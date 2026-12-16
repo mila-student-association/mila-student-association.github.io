@@ -1,0 +1,6 @@
+# Floating "Join" button, shown in the bottom right corner of every page.
+# `link` can be one address for both languages, or one per language (en/fr).
+text:
+  en: Join AÉM
+  fr: Rejoignez l’AÉM
+link: https://ilot.io/apps/forms/s/feSEaGFyRRqXC5G8Gzg2SixC
