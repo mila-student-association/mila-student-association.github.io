@@ -1,0 +1,20 @@
+---
+layout: null
+---
+{% comment %}
+  Used by jekyll-redirect-from for `redirect_from` and `redirect_to`.
+  Replaces the plugin's own template, which always redirects to the `url` in _config.yml.
+  This one stays on the current domain, so redirects work wherever the website is hosted.
+{% endcomment %}
+{% assign target = page.redirect.to | remove_first: site.url %}
+<!DOCTYPE html>
+<html lang="{{ site.default_lang }}">
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href="{{ page.redirect.to }}">
+  <script>location="{{ target }}"</script>
+  <meta http-equiv="refresh" content="0; url={{ target }}">
+  <meta name="robots" content="noindex">
+  <h1>Redirecting&hellip;</h1>
+  <a href="{{ target }}">Click here if you are not redirected.</a>
+</html>
