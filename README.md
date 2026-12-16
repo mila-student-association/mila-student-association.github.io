@@ -203,6 +203,7 @@ Before you open a pull request, look at your change in both languages and in a n
 - [ ] Team page: divide the team into board and steering committee, and add past boards
 - [ ] Resources page: upload the French version of the bylaws (only the English one is there)
 - [ ] Resources page: check that these bylaws are the most up-to-date ones (there may be another version that was used for the official OBNL registration)
+- [ ] Bylaws: replace the Google Drive links to the Democratic Rules of Order with a link to the entry on our Resources page
 - [ ] Resources page: check if other documents should be added
 - [ ] Resources page: decide if general assembly notes should be private or public (public notes can go on the website, private ones should probably live somewhere else)
 - [ ] Contact page: add address etc.
