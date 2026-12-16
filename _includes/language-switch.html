@@ -1,6 +1,7 @@
 {% comment %}
   Links to the current page in the other language.
   Renders nothing if the page has no translation.
+  `class` adds CSS classes, e.g. {% raw %}{% include language-switch.html class="is-hidden-desktop" %}{% endraw %}
 {% endcomment %}
 {% if page.translation_key %}
   {% assign current_lang = page.lang | default: site.default_lang %}
@@ -8,7 +9,7 @@
   {% for translation in translations %}
     {% if translation.lang and translation.lang != current_lang %}
         <a
-          class="navbar-item language-switch"
+          class="navbar-item language-switch {{ include.class }}"
           href="{{ translation.url | relative_url }}"
           hreflang="{{ translation.lang }}"
           lang="{{ translation.lang }}"

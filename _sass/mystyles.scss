@@ -462,7 +462,7 @@ a {
 
 /* --- Language switcher -------------------------------------------------- */
 
-.navbar-end .language-switch {
+.navbar .language-switch {
   font-weight: 700;
   letter-spacing: 0.04em;
 
@@ -471,6 +471,17 @@ a {
     margin-left: 0.75rem;
     padding-left: 1.25rem;
     padding-right: 1.25rem;
+  }
+}
+
+/* Small screens: directly left of the burger */
+.navbar-brand .language-switch {
+  margin-left: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+
+  + .navbar-burger {
+    margin-left: 0;
   }
 }
 
